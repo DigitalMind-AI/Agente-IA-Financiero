@@ -314,7 +314,7 @@ Contributions are welcome! Please:
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 👨‍💻 Author
+## 👨‍💻 Author: Mateo Soliz - Researcher - Digital Mind. Quito, Ecuador
 
 Created with ❤️ as a financial AI research project.
 
@@ -328,9 +328,9 @@ Created with ❤️ as a financial AI research project.
 
 ## 📞 Support
 
-- 📧 Email: your.email@example.com
-- 🐛 Issues: [GitHub Issues](https://github.com/yourusername/financial-ai-assistant/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/yourusername/financial-ai-assistant/discussions)
+- 📧 Email: mxsoliz@digitalmind-ai.com
+- 🐛 Issues: [GitHub Issues](https://github.com/mattx76/financial-ai-assistant/issues)
+- 💬 Discussions: [GitHub Discussions](https://github.com/mattx76/financial-ai-assistant/discussions)
 
 ---
 
